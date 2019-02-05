@@ -16,13 +16,13 @@
 This package is one first approach to java language for outsiders programmers.
 I am implementing some useful functions in a basic package.
 
-#History
+# History
 
 Every time I start to study a new language, I miss the lost structures/commands/statements.
 So I try to construct that lost functions in the new programming language I'm studying.
 I started this practice a very long time ago, around 1988. 
 
-#Implemented functions/procedures
+# Implemented functions/procedures
 
 print -> it is a function that prints to stdout whatever kind of object is submitted in its parameters. (Python's print-like)
 
@@ -47,13 +47,13 @@ rnd-> random double number; the parameter is a multiplying coefficient.
 rndInt-> random integer number; the parameter is a multiplying coefficient.
 
 
-#Constants
+# Constants
 
 I*  -> Ink (foreground) colours to console with ansi codes { IGREY; IBLACK; IRED; IGREEN; IYELLOW; IBLUE; IMAGENTA; ICYAN; IWHITE }
 
 P*  -> Paper (background) colours to console with ansi codes { PGREY; PBLACK; PRED; PGREEN; PYELLOW; PBLUE; PMAGENTA; PCYAN; PWHITE }
 
-#Contribution
+# Contribution
 
 If you want to contribute, contact <metfar@gmail.com>
 
