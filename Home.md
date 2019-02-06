@@ -1,26 +1,26 @@
 # Welcome to the JavaPrintf wiki!
 
- * Copyright 2019 William Martinez Bas <metfar@gmail.com>
+This package is one first approach to java language for outsiders programmers.
+I am implementing some useful functions in a basic package.
 
+
+ * Copyright 2019 William Martinez Bas <metfar@gmail.com>
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation; either version 2 of the License, or
  * (at your option) any later version.
-
  * This program is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
 
-
-This package is one first approach to java language for outsiders programmers.
-I am implementing some useful functions in a basic package.
-
+ 
 # History
 
 Every time I start to study a new language, I miss the lost structures/commands/statements.
 So I try to construct that lost functions in the new programming language I'm studying.
 I started this practice a very long time ago, around 1988. 
+This is my practical introduction to modern java language, dragging old customs.
 
 # Implemented functions/procedures
 
@@ -66,6 +66,4 @@ P*  -> Paper (background) colours to console with ansi codes { PGREY; PBLACK; PR
 If you want to contribute, contact <metfar@gmail.com>
 
 Thanks a lot! w
-
-
 
