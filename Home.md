@@ -28,6 +28,10 @@ print -> it is a function that prints to stdout whatever kind of object is submi
 
 printf-> provides a c/php-like printf (or an aproximation to it).
 
+printc-> set colours to background and foreground, and then, print.
+
+input-> prompt a message and return a string row from stdin.
+
 clrscr-> ansi code for clear screen;
 
 gotoxy-> ansi code move cursor to x column, y row
