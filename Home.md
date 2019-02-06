@@ -28,6 +28,10 @@ print -> it is a function that prints to stdout whatever kind of object is submi
 
 printf-> provides a c/php-like printf (or an aproximation to it).
 
+background(n)-> set paper colour to n (number or Pcolour).
+
+foreground(n)-> set ink colour to n (number or Icolour).
+
 printc-> set colours to background and foreground, and then, print.
 
 input-> prompt a message and return a string row from stdin.
